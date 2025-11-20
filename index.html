@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>高血脂個案管理系統</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <div id="app">
+    <header class="app-header">
+      <div class="logo">
+        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+          stroke-linecap="round" stroke-linejoin="round">
+          <path
+            d="M20.42 4.58a5.4 5.4 0 0 0-7.65 0l-.77.78-.77-.78a5.4 5.4 0 0 0-7.65 0C1.46 6.7 1.33 10.28 4 13l8 8 8-8c2.67-2.72 2.54-6.3.42-8.42z">
+          </path>
+        </svg>
+        <span>LipidGuard</span>
+      </div>
+      <div class="user-profile">
+        <div class="avatar">Dr</div>
+        <span>Dr. Smith</span>
+      </div>
+    </header>
+
+    <main class="main-content">
+      <section class="search-section">
+        <h1>高血脂個案管理</h1>
+        <p class="subtitle">輸入病歷號以查詢資格與狀態</p>
+
+        <div class="search-bar">
+          <input type="text" id="patient-id-input" list="chart-numbers" placeholder="輸入病歷號 (例如: P001)"
+            autocomplete="off">
+          <datalist id="chart-numbers"></datalist>
+          <button id="search-btn">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="11" cy="11" r="8"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+            查詢
+          </button>
+        </div>
+      </section>
+
+      <section id="dashboard" class="dashboard hidden">
+        <!-- Injected by JS -->
+      </section>
+    </main>
+  </div>
+  <script type="module" src="/src/main.js"></script>
+</body>
+
+</html>
